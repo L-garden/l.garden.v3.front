@@ -40,7 +40,7 @@
 - 음료(signature/coffee/non-coffee/tea/ade&smoothie): `tv.html` 음료 목록 + `print-1.html` 왼쪽.
 - 빙수: `tv.html` 오른쪽 카드 1행(Bing-su) + `print-1.html` 오른쪽 목록과 사진.
 - 브런치: `tv.html` 카드(머쉬룸 파니니는 Bing-su 행 4번째 칸) + `print-2.html` 카드.
-- 왼쪽 음료 사진(TV): 아보카도라떼, 망고말차라떼, 대추차, 뱅쇼.
+- 왼쪽 음료 사진(TV): 아보카도라떼, 망고말차라떼, 대추차, 윈터뱅쇼.
 - 공지/원산지: `tv.html` 카드 2행 4번째 칸, `print-2.html` 3행 3번째 칸.
 
 현재 판끼리 원래 다른 부분(Figma 원본 그대로 옮김. 요청이 없으면 맞추지 말 것):
