@@ -29,6 +29,7 @@ const S = {
   carnation: c => svg(`<path d="M12 22v-9" stroke="#4f9d58" stroke-width="1.5"/><path d="M4 9q1-5 4-4 1-4 4-1 3-3 4 1 3-1 4 4-2 5-8 5T4 9z" fill="${c}"/>`),
   pepero: c => svg(`<rect x="10.5" y="1" width="3" height="22" rx="1.5" fill="#e8d5b0"/><rect x="10" y="1" width="4" height="14" rx="2" fill="${c}"/>`),
   bubble: c => svg(`<circle cx="12" cy="12" r="8" fill="none" stroke="${c}" stroke-width="1.6"/><path d="M8 9q1-2 3-2" stroke="${c}" stroke-width="1.4" fill="none"/>`),
+  santa: () => svg(`<path d="M5 10q1-8 9-8 5 0 6 6l-3-1-1 3z" fill="#fa6868"/><circle cx="20" cy="8.5" r="2" fill="#fff" stroke="#c9ccd1" stroke-width=".7"/><circle cx="12" cy="13.5" r="5.5" fill="#ffd9c0"/><path d="M5.5 14q0 9 6.5 9t6.5-9q-3 2.5-6.5 2.5T5.5 14z" fill="#fff" stroke="#c9ccd1" stroke-width=".7"/><rect x="4.5" y="9" width="15" height="3" rx="1.5" fill="#fff" stroke="#c9ccd1" stroke-width=".7"/><circle cx="9.8" cy="13.6" r=".9" fill="#1e1e1e"/><circle cx="14.2" cy="13.6" r=".9" fill="#1e1e1e"/><circle cx="12" cy="15.6" r="1.1" fill="#fa6868"/>`),
   jamo: (c, ch) => svg(`<text x="12" y="19" text-anchor="middle" font-size="20" font-family="Maplestory, sans-serif" fill="${c}">${ch}</text>`),
 };
 
@@ -46,7 +47,7 @@ const THEMES = {
   hangul: { name: '한글날', motion: 'float', sprites: ['ㄱ', 'ㄴ', 'ㄷ', 'ㅎ', 'ㅏ', 'ㅑ', 'ㅗ'].map((ch, i) => S.jamo(['#64bb68', '#77bef0', '#ff894f', '#fa6868'][i % 4], ch)) },
   halloween: { name: '할로윈', motion: 'float', sprites: [S.bat('#3b2e4a'), S.bat('#57595b'), S.pumpkin(), S.star('#ff894f')], twinkle: true },
   pepero: { name: '빼빼로데이', motion: 'fall', sprites: [S.pepero('#7b542f'), S.pepero('#f3a6bd'), S.pepero('#57595b')] },
-  christmas: { name: '크리스마스', motion: 'fall', sprites: [S.flake('#8cc4ec'), S.ornament('#fa6868'), S.ornament('#64bb68'), S.star('#ffcf4a')], twinkle: true },
+  christmas: { name: '크리스마스', motion: 'fall', sprites: [S.santa(), S.flake('#8cc4ec'), S.santa(), S.flake('#b5daf5')] },
   autumn: { name: '가을(단풍)', motion: 'fall', sprites: [S.maple('#fa6868'), S.ginkgo('#ffcf4a'), S.maple('#e04f5f'), S.ginkgo('#e8a900')] },
 };
 
