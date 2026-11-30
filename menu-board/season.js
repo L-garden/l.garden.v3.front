@@ -7,7 +7,7 @@ const ENABLED = {
   taegeuk: true, family: true, hangul: true, halloween: false, pepero: true, christmas: true, autumn: true,
 };
 // 기간과 상관없이 지금 바로 띄울 테마 이름. 없으면 ''
-const FORCE = '';
+const FORCE = 'christmas';
 
 // ── 조각 모양 (24x24 SVG) ──
 const svg = body => `<svg viewBox="0 0 24 24" width="100%" height="100%">${body}</svg>`;
